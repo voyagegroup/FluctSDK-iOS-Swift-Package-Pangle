@@ -4,7 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "FluctSDKMediationAdapterPangle",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v13)],
     products: [
         .library(
             name: "FluctSDKMediationAdapterPangle",
@@ -14,11 +14,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/voyagegroup/FluctSDK-iOS-Swift-Package.git",
-            exact: "6.46.0"
+            exact: "6.46.1"
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage.git",
-            exact: "8.3.0-release.9"
+            exact: "8.5.0-release.5"
         ),
     ],
     targets: [
